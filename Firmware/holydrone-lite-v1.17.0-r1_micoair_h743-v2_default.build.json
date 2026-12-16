@@ -1,0 +1,23 @@
+{
+  "artifact": "holydrone-lite-v1.17.0-r1_micoair_h743-v2_default.px4",
+  "sha256": "ad7362f9d5eee2e309fca6693e6ee948a6255a2d347179dbfdb54b2408875054",
+  "source_repository": "https://github.com/HOLYNOTBAD/PX4-Autopilot-holydrone.git",
+  "source_branch": "holydrone_lite/px4-1.17.0",
+  "source_commit": "53aaa5500aa07de59815e5d886ce4353fc47bbd0",
+  "source_tag": "holydrone-lite-v1.17.0-r1",
+  "target": "micoair_h743-v2_default",
+  "board_id": 1179,
+  "image_size": 1939552,
+  "image_maxsize": 1966080,
+  "build_time_unix": 1797421616,
+  "compiler": "arm-none-eabi-gcc (15:9-2019-q4-0ubuntu1) 9.2.1 20191025 (release) [ARM/arm-9-branch revision 277599]",
+  "build_command": "make micoair_h743-v2_default",
+  "source_worktree_changes": [
+    ".vscode/settings.json (local editor settings; preserved)"
+  ],
+  "validation": [
+    "Build completed successfully",
+    "Firmware board ID, source commit and decompressed image size verified"
+  ],
+  "hardware_tested": false
+}
